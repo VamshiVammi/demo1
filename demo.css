@@ -1,0 +1,25 @@
+#inner
+{
+    height: 20vh;
+    width: 20vw;
+    background-color: brown;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#outer
+{
+    background-color: aqua;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    margin: 0;
+}
